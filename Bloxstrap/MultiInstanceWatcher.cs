@@ -23,7 +23,7 @@
 
         private static void FireInitialisedEvent()
         {
-            using EventWaitHandle initEventHandle = new EventWaitHandle(false, EventResetMode.AutoReset, "Bloxstrap-MultiInstanceWatcherInitialisationFinished");
+            using EventWaitHandle initEventHandle = new EventWaitHandle(false, EventResetMode.AutoReset, $"{App.ProjectName}-MultiInstanceWatcherInitialisationFinished");
             initEventHandle.Set();
         }
 
